@@ -1,6 +1,6 @@
 # Hi, I'm Lexa 👋
 
-I'm **Alexander Appiah-Kubi** (LexaStrong), a full-stack developer and IT student in Accra, Ghana. I build web, mobile, and backend software for African markets, with a focus on offline-first and mobile-first design.
+I'm **Alexander Appiah-Kubi Armstrong** (LexaStrong), a full-stack developer and IT student in Accra, Ghana. I build web, mobile, and backend software for African markets, with a focus on offline-first and mobile-first design.
 
 ## 💻 Programming
 
